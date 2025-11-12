@@ -90,9 +90,8 @@ logs/
 # *.h5
 # *.ckpt
 
-# Data files (uncomment if you don't want to track large data files)
-# data/*.csv
-# data/*.tsv
-# data/*.png
-# data/*.html
+# Data files (exclude large data files)
+data/raw/
+*.csv
+*.tsv
 
